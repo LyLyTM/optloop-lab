@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optloop-lab"
+version = "0.1.0"
+description = "Toy simulation of OptLoop joint step-and-loop allocation for looped diffusion transformers: exact Markov DP vs step-only/loop-only/greedy/caching baselines (arXiv:2612.28420)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["optloop_lab"]
